@@ -1,0 +1,58 @@
+# Hurricane Threat Index — Meteo 473
+
+> Replace every bracketed placeholder before submitting. This file is a TEMPLATE; rename to `README.md` in your repository.
+
+## Team
+
+| Group member | Role and specific contributions |
+|---|---|
+| Matt Nickles | Index coding, validation, data plotting, data processing, repository creation |
+| Chris Meyer | Event testing, project idea creation, data processing, determined index variables and weight |
+| Michael Clark | JS interaction, image upload, threat image saving, offline code creation |
+8.2
+## Purpose and audience
+
+Our threat index is made mainly for people on the East/Gulf coasts of America who are at risk for hurricanes. People can use the model to track hurricane movement as it makes landfall. It answers the question of where hurricane effects are most prominent in the ocean at any given timestep.  It can also track the reminents of hurricanes as they go into the Atlantic.
+
+## Method
+
+- **Model / dataset:** We used the ECMWF model with the euro initialization from October 10th 2026 at 00z. We used this time because our target event, hurricane Isaias, made landfall at 8:30 PM Central time on the 9th and 00z euro takes place at 7pm CST 
+- **Variables and units:** Total Precipitation (Inches), Wave Height (Feet), Wind Speed (Miles Per Hour), Mean Sea Level Pressure (Millibars)
+- **Index function:** The path to the index function is `path/threat_index.py`. The formula weighs total precipitation and waveheight at 30% each as they are most indicative of a hurricane.  Windspeed is weighed at 25% as it is a very important variable in detecting hurricanes, but can also be picked up by inland storms irrelevant to our model. Mean sea level pressure is weighed at 15% because it is most variable across the atmosphere, yet still important for hurricane detection.
+- **Scale interpretation:** Small Values demonstrate a low risk scenario such as a tropical storm or a mild thunderstorm.  High values mean a high risk scenario where a hurricane is most likely present.
+- **Limitations:** The index does not work well for inland indexing as waveheight becomes irrelevant on land.  The other main limitation is that total precipitation takes time to increase so index values can be under reported until multiple timesteps pass.
+
+## Results
+
+[Describe one high-end and one low-end result with specific evidence. State whether images are historical or live.]
+
+## How to reproduce
+
+1. Set up [Python version and necessary environment, e.g. conda environment details].
+2. Obtain [The ecmwf model, source, initialization time of 2026-10-9 00:00, the variables total precipitation, waveheight, windspeed, and mean sea level pressure, access instructions] and save to `data/` locally. **Do not upload large GRIB/NetCDF data.** 
+3. Run [`python path/to/your_processing_script.py`] to create local data outputs.
+4. Run `threat_index.py` to create images for all forecast lead times.
+5. Place images at `website/images/` and open `website/index.html` in a browser.
+
+## Repository organization
+
+| Path | Purpose |
+|---|---|
+| `website/` | HTML / CSS / JavaScript and final displayed PNGs |
+| `scripts/` | Code for calculating the index and exporting plots |
+| `notebooks/` | Explanatory and evaluation notebooks |
+| `docs/` | Methods, evaluation, accessibility and disclosures |
+| `data/` | Local model files only; ignored by GitHub |
+
+## Collaboration and AI use
+
+- See `AI_DISCLOSURE_AND_CONTRIBUTIONS.md` for individual responsibilities, examples of tests performed, and use of AI tools.
+- Each member contributed through their own GitHub account using the repository web interface. https://github.com/min5227/Meteo-473-FA26-G2/commits/main/
+
+## Site / code links
+
+- Website: https://www.meteo.psu.edu/meteo473/fa26/group2/
+- GitHub repository: https://github.com/min5227/Meteo-473-FA26-G2
+
+## License
+[Choose an appropriate LICENSE and attribute any third-party code/images/data.]
