@@ -28,7 +28,8 @@ Our threat index is made mainly for people on the East/Gulf coasts of America wh
 
 ## How to reproduce
 
-1. Set up [Python version and necessary environment, e.g. conda environment details].
+1. Set up [Set up Python 3.13.11 using the METEO 473 conda environment. Activate the environment in the terminal using conda activate meteo473
+The required libraries include NumPy (2.4.1), Xarray (2025.12.0), Pandas (2.3.3), Matplotlib (3.10.8), Cartopy (0.25.0), NetCDF4 (1.7.4), Herbie (2025.12.0), cfgrib (0.9.15.1), and ecCodes (2.44.0). Local Cartopy geographic boundary data is also needed to reproduce the state borders and coastlines.].
 2. Obtain [The ecmwf model, source, initialization time of 2026-10-9 00:00, the variables total precipitation, waveheight, windspeed, and mean sea level pressure, access instructions] and save to `data/` locally. **Do not upload large GRIB/NetCDF data.** 
 3. Run [`python path/to/your_processing_script.py`] to create local data outputs.
 4. Run `threat_index.py` to create images for all forecast lead times.
