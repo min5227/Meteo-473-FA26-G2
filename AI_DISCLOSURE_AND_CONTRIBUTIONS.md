@@ -1,0 +1,34 @@
+# MS3: individual contributions and AI-use disclosure
+
+**Group / index:** Group 2 / Hurricane Threat Index
+
+**Member 1: Matt Nickles**
+
+- Files, sections and tasks I directly contributed: All plots and primary event data saving for MS1, index creation, unit conversions, and plotting for MS2, website composition, repository creation, and the writing of the README.
+- How I tested the parts I worked on: I reset the kernal for different files and ran them from scratch to see if any error codes would show up.  I also ran test code to troubleshoot where any errors were so I could better address them.  Trial and error was used consistently to find and fix errors.
+- One specific choice I made and why: I decided to put a lot of work into the unit conversions of the inputs for the index rather than just taking model units because I wanted the primary audience to have reliable data in the most common units for the east coast/gulf area.
+- AI tools used (or "none"): Chatgpt and Microsoft Co-Pilot
+- Example prompts, generated output and where incorporated: I used these tools to ask about various error codes, the main one being 'permission denied'. This was incorporated throughout MS1 and MS2 to fix data aquisition errors.
+- Corrections / tests of AI output and what I learned: I learned how to use different tests to troubleshoot the location of different code errors.  This helped me to understand that certain errors were only minor things when they appeared major.
+
+**Member 2: [name]**
+
+- Files, sections and tasks I directly contributed: [...]
+- How I tested the parts I worked on: [...]
+- One specific choice I made and why: [...]
+- AI tools used (or "none"): [...]
+- Example prompts, generated output and where incorporated: [...]
+- Corrections / tests of AI output and what I learned: [...]
+
+**Member 3: [name]**
+
+- Files, sections and tasks I directly contributed: [...]
+- How I tested the parts I worked on: [...]
+- One specific choice I made and why: [...]
+- AI tools used (or "none"): [...]
+- Example prompts, generated output and where incorporated: [...]
+- Corrections / tests of AI output and what I learned: [...]
+
+**Group statement:** Group work was split up across members.  Matt took over most of the plotting, primary event data handling, and website work.  Chris took over setting the project goals, processing the extreme event data, and defining the index variables/weights.  Mike worked on the offline saving of our code, the saving of the threat index and images into a python file, and the aquisition of observation reference photos for our primary event.  We checked over each other's work by restarting the kernal and running cells to make sure there were no errors in the code.  If any outputs looked off, we worked together to pinpoint errors and resolve them as a group.  Once the code/text was accurate to our vision, we saved it into our files.
+
+> MS3 allows extensive generative-AI code help, but it must be disclosed. Every member should be able to explain and demonstrate the code they submit. Do not share secrets or private information with public AI tools.
