@@ -1,7 +1,5 @@
 # Hurricane Threat Index — Meteo 473
 
-> Replace every bracketed placeholder before submitting. This file is a TEMPLATE; rename to `README.md` in your repository.
-
 ## Team
 
 | Group member | Role and specific contributions |
