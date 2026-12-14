@@ -56,4 +56,6 @@ The required libraries include NumPy (2.4.1), Xarray (2025.12.0), Pandas (2.3.3)
 - GitHub repository: https://github.com/min5227/Meteo-473-FA26-G2
 
 ## License
-[Choose an appropriate LICENSE and attribute any third-party code/images/data.]
+Copyright (c) 2026 Meteo 473 FA26 Group 2.
+
+This project is licensed under the MIT License. See the LICENSE file for details.
