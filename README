@@ -23,8 +23,7 @@ Our threat index is made mainly for people on the East/Gulf coasts of America wh
 - **Limitations:** The index does not work well for inland indexing as waveheight becomes irrelevant on land.  The other main limitation is that total precipitation takes time to increase so index values can be under reported until multiple timesteps pass.
 
 ## Results
-
-[Describe one high-end and one low-end result with specific evidence. State whether images are historical or live.]
+For the High end event we used Hurricane Helene, while for the low end event we used tropical storm Edouard. as expected, the average index value for Edouard was very low since the storm was a relatively low impact landfalling tropical storm. We expected Helene to be on the high end of the scale, but the values ended up being very similar to our primary event, Hurricane Isaias, instead. This was due to Helene's impacts being more catostrophic inland, while we found out our index worked best right on the coast due to the waveheigh variable in the index. These images are historical since they are from model runs right before these storms made landfall. 
 
 ## How to reproduce
 
