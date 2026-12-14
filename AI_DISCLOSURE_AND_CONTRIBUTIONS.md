@@ -11,14 +11,14 @@
 - Example prompts, generated output and where incorporated: I used these tools to ask about various error codes, the main one being 'permission denied'. This was incorporated throughout MS1 and MS2 to fix data aquisition errors.
 - Corrections / tests of AI output and what I learned: I learned how to use different tests to troubleshoot the location of different code errors.  This helped me to understand that certain errors were only minor things when they appeared major.
 
-**Member 2: [name]**
+**Member 2: Chris Meyer**
 
-- Files, sections and tasks I directly contributed: [...]
-- How I tested the parts I worked on: [...]
-- One specific choice I made and why: [...]
-- AI tools used (or "none"): [...]
-- Example prompts, generated output and where incorporated: [...]
-- Corrections / tests of AI output and what I learned: [...]
+- Files, sections and tasks I directly contributed: : I did all the early Aspects of MS1 and planned out the entire index, while helping on other parts of the MS1 assignments. I also did the high and low end events for MS2 and contributed to the ReadMe while adding files and text to the website throughout for MS3. 
+- How I tested the parts I worked on: : I ran each part and made sure to reset the kernals from the start to make sure that each part still worked even when I did that.  
+- One specific choice I made and why: : I chose how to weigh the variables with precip and wave heigh being near the top since those are the most impactful aspects of a Hurricane. 
+- AI tools used (or "none"): Chatgpt. 
+- Example prompts, generated output and where incorporated: I asked it about code errors and ways to troubleshoot the code. 
+- Corrections / tests of AI output and what I learned: : This showed me that most of the errors were very small mistakes.
 
 **Member 3: [Michael Clark]**
 
