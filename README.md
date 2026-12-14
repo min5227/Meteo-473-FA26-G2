@@ -7,7 +7,7 @@
 | Matt Nickles | Index coding, validation, data plotting, data processing, repository creation, website composition |
 | Chris Meyer | Event testing, project idea creation, data processing, determined index variables and weight |
 | Michael Clark | JS interaction, image upload, threat image saving, offline code creation |
-8.2
+
 ## Purpose and audience
 
 Our threat index is made mainly for people on the East/Gulf coasts of America who are at risk for hurricanes. People can use the model to track hurricane movement as it makes landfall. It answers the question of where hurricane effects are most prominent in the ocean at any given timestep.  It can also track the reminents of hurricanes as they go into the Atlantic.
