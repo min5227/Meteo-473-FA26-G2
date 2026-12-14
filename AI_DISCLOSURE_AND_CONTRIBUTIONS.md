@@ -20,12 +20,12 @@
 - Example prompts, generated output and where incorporated: [...]
 - Corrections / tests of AI output and what I learned: [...]
 
-**Member 3: [name]**
+**Member 3: [Michael Clark]**
 
-- Files, sections and tasks I directly contributed: [...]
-- How I tested the parts I worked on: [...]
-- One specific choice I made and why: [...]
-- AI tools used (or "none"): [...]
+- Files, sections and tasks I directly contributed: [Contributed to the “How to Reproduce” section of the README, documenting the Python environment, required libraries, model data requirements, and instructions for running the project.]
+- How I tested the parts I worked on: [Used the JupyterHub terminal to verify the Python version, conda environment, and installed library versions to ensure the reproduction instructions were accurate.]
+- One specific choice I made and why: [I chose to include the specific Python and library versions in the reproduction instructions to minimize compatibility issues and make it easier for others to recreate our project.]
+- AI tools used (or "none"): [None]
 - Example prompts, generated output and where incorporated: [...]
 - Corrections / tests of AI output and what I learned: [...]
 
